@@ -1,10 +1,130 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <title>Mi Primera Página</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Ivan Renteria</title>
+  <meta name="description" content="Portfolio de videojuegos en Unity: proyectos 3D, VR y AI/ML con demos, repositorios y documentacion.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
 </head>
 <body>
-    <h1>¡Hola, mundo!</h1>
-    <p>Este es el HTML más básico.</p>
+  <div class="bg-layer" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="orb orb-c"></span>
+  </div>
+
+  <header class="top-nav">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand">IVAN RENTERIA</a>
+      <nav class="nav-links" aria-label="Navegacion principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mi</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Activar modo oscuro">
+          Modo oscuro
+        </button>
+        <a class="button small" href="https://github.com/Jaivaan" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero container reveal">
+      <p class="hero-kicker">Portfolio de videojuegos</p>
+      <h1>Diseñador y programador de videojuegos en Unity</h1>
+      <p class="hero-copy">
+        Proyectos desarrollados en 3D, VR y machine learning, con foco en gameplay, colaboracion en equipo y calidad de produccion.
+      </p>
+      <div class="hero-tech">
+        <span>Unity</span>
+        <span>C#</span>
+        <span>VR/XR</span>
+        <span>ML-Agents</span>
+        <span>Co-op</span>
+      </div>
+      <div class="hero-stats" id="heroStats" aria-live="polite"></div>
+      <div class="hero-actions">
+        <a class="button" href="#proyectos">Ver proyectos</a>
+        <a class="button" href="#contacto">Contactar</a>
+      </div>
+    </section>
+
+    <section class="controls container reveal" id="proyectos">
+      <div class="controls-head">
+        <h2>Proyectos destacados</h2>
+        <p>Todo el contenido del portfolio anterior en formato web interactivo.</p>
+      </div>
+      <div class="controls-row">
+        <div class="filter-group" role="group" aria-label="Filtrar proyectos">
+          <button class="filter active" data-filter="all" type="button">Todos</button>
+          <button class="filter" data-filter="3d" type="button">3D</button>
+          <button class="filter" data-filter="vr" type="button">VR</button>
+          <button class="filter" data-filter="ml" type="button">ML</button>
+          <button class="filter" data-filter="coop" type="button">Co-op</button>
+        </div>
+        <label class="search-wrap">
+          <span class="sr-only">Buscar proyecto</span>
+          <input id="searchInput" type="search" placeholder="Buscar por nombre, stack o rol...">
+        </label>
+      </div>
+    </section>
+
+    <section class="container reveal">
+      <div id="projectsGrid" class="project-grid" aria-live="polite"></div>
+      <p id="emptyState" class="empty-state" hidden>No hay proyectos que coincidan con el filtro actual.</p>
+    </section>
+
+    <section class="about container reveal" id="sobre-mi">
+      <h2>Sobre mi</h2>
+      <p>
+        Soy Ivan Renteria Ugartechea. Trabajo en diseno y programacion de videojuegos, especialmente en Unity con C#.
+        Me interesa crear experiencias jugables claras, iterar con feedback y escalar bien en equipos pequenos y grandes.
+      </p>
+      <div class="about-points">
+        <article>
+          <h3>Direccion de juego</h3>
+          <p>Definicion de vision de producto, priorizacion de mecanicas y coordinacion de equipo.</p>
+        </article>
+        <article>
+          <h3>Programacion gameplay</h3>
+          <p>Sistemas de combate, interaccion, control de ritmo y bucles de progresion.</p>
+        </article>
+        <article>
+          <h3>AI y prototipado</h3>
+          <p>Iteracion de agentes y pruebas tecnicas para validar comportamiento y dificultad.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacto">
+    <div class="container footer-inner">
+      <h2>Contacto</h2>
+      <div class="footer-links">
+        <a href="https://github.com/Jaivaan" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/iv%C3%A1n-renter%C3%ADa-ugartechea-b34197269/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:renteugarte3@gmail.com">renteugarte3@gmail.com</a>
+      </div>
+      <p class="footer-note">© 2026 Ivan Renteria Ugartechea. Hecho con HTML, CSS y JavaScript.</p>
+    </div>
+  </footer>
+
+  <dialog id="projectDialog" class="project-dialog">
+    <article class="dialog-card">
+      <button id="closeDialog" class="close-dialog" type="button" aria-label="Cerrar detalle">Cerrar</button>
+      <div id="dialogContent"></div>
+    </article>
+  </dialog>
+
+  <noscript>
+    <p class="noscript">Activa JavaScript para usar filtros y detalle interactivo de proyectos.</p>
+  </noscript>
 </body>
 </html>
