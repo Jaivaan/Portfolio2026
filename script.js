@@ -10,7 +10,7 @@ const projects = [
     challenge:
       "Unir la IA de los alumnos, los puzles de la pizarra, la asistencia por reconocimiento de voz y un aula reactiva en un ciclo jugable donde cada distracción afecta a la nota media de la clase.",
     tags: ["3d"],
-    cover: "assets/images/projects/class-under-control-cover.svg",
+    cover: "assets/images/projects/class-under-control-cover-v2.svg",
     repo: "https://github.com/Jaivaan/Class-Under-Control-Demo",
     demos: [
       { label: "Demo principal", url: "https://youtu.be/gi_BQMt8HDM" }
@@ -432,3 +432,4 @@ function init() {
 }
 
 init();
+
