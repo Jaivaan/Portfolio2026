@@ -115,7 +115,6 @@ const grid = document.getElementById("projectsGrid");
 const emptyState = document.getElementById("emptyState");
 const searchInput = document.getElementById("searchInput");
 const filterButtons = document.querySelectorAll(".filter");
-const heroStats = document.getElementById("heroStats");
 const dialog = document.getElementById("projectDialog");
 const dialogContent = document.getElementById("dialogContent");
 const closeDialogButton = document.getElementById("closeDialog");
@@ -174,27 +173,6 @@ function setupThemeToggle() {
   } else if (typeof systemThemeQuery.addListener === "function") {
     systemThemeQuery.addListener(onSystemThemeChange);
   }
-}
-
-function renderStats() {
-  const totalProjects = projects.length;
-  const totalDemos = projects.reduce((acc, item) => acc + item.demos.length, 0);
-  const totalDocs = projects.reduce((acc, item) => acc + item.docs.length, 0);
-
-  heroStats.innerHTML = `
-    <article>
-      <strong>${totalProjects}</strong>
-      <span>proyectos</span>
-    </article>
-    <article>
-      <strong>${totalDemos}</strong>
-      <span>demos</span>
-    </article>
-    <article>
-      <strong>${totalDocs}</strong>
-      <span>documentos</span>
-    </article>
-  `;
 }
 
 function normalize(text) {
@@ -423,7 +401,6 @@ function runRevealObserver() {
 
 function init() {
   setupThemeToggle();
-  renderStats();
   renderProjects();
   setupFilterEvents();
   setupSearchEvents();
