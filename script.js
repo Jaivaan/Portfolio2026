@@ -1,5 +1,25 @@
 const projects = [
   {
+    slug: "class-under-control",
+    title: "Class Under Control",
+    subtitle: "TFG | Simulador 3D de gestión del aula en Unity",
+    summary:
+      "Simulador de gestión del aula en primera persona desarrollado en Unity. El jugador reparte su atención entre la asistencia, los incidentes de los alumnos y varias actividades bajo presión de tiempo; la nota media refleja cómo evoluciona la clase.",
+    role: "Diseñador y programador",
+    stack: ["Unity", "C#", "Behavior Trees", "Voice Recognition", "HDRP"],
+    challenge:
+      "Unir la IA de los alumnos, los puzles de la pizarra, la asistencia por reconocimiento de voz y un aula reactiva en un ciclo jugable donde cada distracción afecta a la nota media de la clase.",
+    tags: ["3d"],
+    cover: "assets/images/projects/class-under-control-cover.svg",
+    repo: "https://github.com/Jaivaan/Class-Under-Control-Demo",
+    demos: [
+      { label: "Demo principal", url: "https://youtu.be/gi_BQMt8HDM" }
+    ],
+    docs: [
+      { label: "Memoria del TFG", url: "docs/class-under-control/class-under-control-tfg.pdf" }
+    ]
+  },
+  {
     slug: "forsoftware",
     title: "Forsoftware",
     subtitle: "Juego 3D en Unity | Equipo de 3",
